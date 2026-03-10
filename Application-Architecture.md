@@ -54,3 +54,55 @@ Trivy는 완전 오픈소스로 무료 사용이 가능하며 컨테이너 이�
 | 복잡한 쿼리 | 높음 | 중간 | 낮음 |
 
 PostgreSQL은 관계형 데이터베이스로 트랜잭션 처리와 복잡한 쿼리에 강점이 있습니다. MongoDB는 비관계형 구조로 사용자, 게시글 간 관계 정의가 불편하고, MySQL은 PostgreSQL에 비해 복잡한 쿼리 처리 성능이 낮습니다. SQLAlchemy와의 호환성과 관계형 데이터 구조에 적합한 PostgreSQL을 선택했습니다.
+
+## 전체 앱 구조 설명
+
+본 애플리케이션은 FastAPI 기반의 서버 사이드 렌더링(SSR) 방식으로 구성되어 있습니다.
+Jinja2 템플릿 엔진을 통해 HTML을 렌더링하며, 별도의 프론트엔드 프레임워크 없이
+Python 백엔드에서 모든 요청을 처리합니다.
+
+### 요청 처리 흐름
+
+사용자 요청 → FastAPI 라우터 → 세션 인증 확인 → DB 조회(SQLAlchemy) → Jinja2 템플릿 렌더링 → 응답 반환
+
+### 사용자 권한 구조
+
+| 권한 | 접근 가능 페이지 |
+|------|------|
+| 비로그인 | 로그인, 회원가입 |
+| 일반 사용자 | 게시글 목록, 작성, 수정, 삭제, 내 게시글 |
+| 관리자 | 전체 사용자 관리, 전체 게시글 관리, Trivy 스캔 이력, 대시보드 |
+
+## 주요 컴포넌트 설명
+
+| 컴포넌트 | 설명 |
+|------|------|
+| main.py | 애플리케이션 진입점. 라우터, DB 모델, 인증 로직 포함 |
+| SessionMiddleware | 세션 기반 사용자 인증 처리 |
+| SQLAlchemy ORM | DB 모델 정의 및 쿼리 처리 |
+| Jinja2 Templates | 서버 사이드 HTML 렌더링 |
+| CryptContext(bcrypt) | 비밀번호 해시 암호화 |
+| Gemini AI Client | 취약점 분석 연동 |
+
+## 디렉터리 구조
+```meramid
+kang-inho/
+├── .github/
+│   ├── scripts/          # AI 분석 스크립트
+│   └── workflows/        # GitHub Actions 파이프라인
+├── app/
+│   ├── main.py           # FastAPI 애플리케이션 메인
+│   ├── static/           # CSS, JS 정적 파일
+│   └── templates/        # Jinja2 HTML 템플릿
+│       └── admin/        # 관리자 페이지 템플릿
+├── database/             # DB 초기화 스크립트
+├── deployments/          # k3s 배포 매니페스트
+│   ├── web.yaml          # FastAPI Deployment, Service
+│   ├── hpa.yaml          # HPA 설정
+│   ├── db-policy.yaml    # NetworkPolicy 설정
+│   └── rbac-restrict.yaml # RBAC 설정
+├── k3s/                  # k3s 관련 설정
+├── Dockerfile            # 컨테이너 이미지 빌드
+├── docker-compose.yaml   # 로컬 실행 구성
+└── requirements.txt      # Python 의존성 목록
+```
