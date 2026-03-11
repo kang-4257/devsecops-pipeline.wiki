@@ -95,14 +95,18 @@ kang-inho/
 │   ├── static/           # CSS, JS 정적 파일
 │   └── templates/        # Jinja2 HTML 템플릿
 │       └── admin/        # 관리자 페이지 템플릿
-├── database/             # DB 초기화 스크립트
 ├── deployments/          # k3s 배포 매니페스트
 │   ├── web.yaml          # FastAPI Deployment, Service
 │   ├── hpa.yaml          # HPA 설정
 │   ├── db-policy.yaml    # NetworkPolicy 설정
 │   └── rbac-restrict.yaml # RBAC 설정
-├── k3s/                  # k3s 관련 설정
+├── k3s/
+│   └── db/               # PostgreSQL 배포 설정
+│       ├── postgres-deploy.yaml  # PostgreSQL Deployment, Service
+│       └── storage.yaml          # PV, PVC 설정
+├── .gitignore
 ├── Dockerfile            # 컨테이너 이미지 빌드
-├── docker-compose.yaml   # 로컬 실행 구성
+├── grafana-svc.yaml      # Grafana NodePort 설정
+├── polaris-svc.yaml      # Polaris NodePort 설정
 └── requirements.txt      # Python 의존성 목록
 ```
