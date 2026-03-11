@@ -104,7 +104,6 @@ kang-inho/
 │   └── db/               # PostgreSQL 배포 설정
 │       ├── postgres-deploy.yaml  # PostgreSQL Deployment, Service
 │       └── storage.yaml          # PV, PVC 설정
-├── .gitignore
 ├── Dockerfile            # 컨테이너 이미지 빌드
 ├── grafana-svc.yaml      # Grafana NodePort 설정
 ├── polaris-svc.yaml      # Polaris NodePort 설정
