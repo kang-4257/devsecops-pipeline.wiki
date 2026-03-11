@@ -3,11 +3,12 @@
 ## DB 스키마 설명
 
 본 애플리케이션은 SQLAlchemy ORM을 통해 테이블을 자동 생성합니다.
-총 5개의 테이블로 구성되어 있으며 사용자, 게시글, 보안 스캔 데이터를 관리합니다.
+총 6개의 테이블로 구성되어 있으며 사용자, 게시글, 댓글, 보안 스캔 데이터를 관리합니다.
 
 ## 테이블 관계 설명
 
 - users 1 : N posts (사용자 한 명이 여러 게시글 작성 가능)
+- posts 1 : N comments (게시글 하나에 여러 댓글 가능)
 - trivy_scans 1 : N vulnerability_logs (스캔 하나에 여러 CVE 취약점 기록)
 
 ## 테이블 정의
@@ -30,6 +31,14 @@
 | status | String | 게시글 상태 (nullable) |
 | owner_id | Integer | FK → users.id |
 | created_at | DateTime | 작성일시 |
+
+### comments
+| 컬럼 | 타입 | 설명 |
+|------|------|------|
+| id | Integer | PK |
+| content | String | 댓글 내용 |
+| post_id | Integer | FK → posts.id |
+| owner_id | Integer | FK → users.id |
 
 ### trivy_scans
 | 컬럼 | 타입 | 설명 |
@@ -73,6 +82,12 @@ erDiagram
         int owner_id FK
         datetime created_at
     }
+    comments {
+        int id PK
+        string content
+        int post_id FK
+        int owner_id FK
+    }
     trivy_scans {
         int id PK
         datetime scanned_at
@@ -93,7 +108,8 @@ erDiagram
         string ai_analysis_report
         datetime created_at
     }
-
+    
     users ||--o{ posts : "작성"
+    posts ||--o{ comments : "포함"
     trivy_scans ||--o{ vulnerability_logs : "포함"
 ```
