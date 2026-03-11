@@ -5,8 +5,9 @@ GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
 자동으로 빌드, 보안 스캔, AI 분석, 배포까지 전 과정이 진행됩니다.
 
 트리거 조건: main 또는 backup 브랜치에 아래 경로 변경 시 실행
-- Dockerfile, requirements.txt, app/, templates/, static/
-- .github/, deployments/, k3s/
+- Dockerfile, requirements.txt
+- app/, .github/, deployments/, k3s/
+- grafana-svc.yaml, polaris-svc.yaml
 
 ## 파이프라인 13단계
 
@@ -20,11 +21,11 @@ GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
 | 5 | Check Trivy Report | 스캔 결과 확인 |
 | 6 | Install Python Dependencies | AI 분석 스크립트 실행을 위한 패키지 설치 |
 | 7 | AI Analysis | Gemini/Groq 하이브리드 AI 취약점 분석 |
-| 8 | Create Issue | GitHub Issue 자동 생성 |
+| 8 | Create Issue | GitHub Issue(AI 보고서) 자동 생성 |
 | 9 | Security Gate | Critical 취약점 발견 시 배포 중단 |
 | 10 | Push to Docker Hub | 검증된 이미지 Docker Hub 업로드 |
 | 11 | Deploy to K3s | k3s 클러스터 자동 배포 |
-| 12 | Post Run Trivy Scan | 배포 후 재스캔 (CRITICAL/HIGH 확인) |
+| 12 | Post Run Trivy Scan | 배포된 이미지 최종 확인용 재스캔 |
 | 13 | Post Checkout code | 코드 체크아웃 확인 |
 
 ## Trivy 스캔 프로세스
