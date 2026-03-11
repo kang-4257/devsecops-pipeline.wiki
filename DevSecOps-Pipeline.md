@@ -16,8 +16,7 @@ GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
 | 1 | Checkout code | 저장소 소스 코드 가져오기 |
 | 2 | Login to Docker Hub | Docker Hub 로그인 |
 | 3 | Build Docker Image | 도커 이미지 빌드 (latest + SHA 태그) |
-| 4 | Run Trivy Scan | 컨테이너 이미지 보안 스캔 (table 형식) |
-| 4-1 | Run Trivy Scan JSON | CVE 파싱용 JSON 형식 스캔 |
+| 4 | Run Trivy Scan JSON | json 형식 (vuln/config/secret) |
 | 5 | Check Trivy Report | 스캔 결과 확인 |
 | 6 | Install Python Dependencies | AI 분석 스크립트 실행을 위한 패키지 설치 |
 | 7 | AI Analysis | Gemini/Groq 하이브리드 AI 취약점 분석 |
@@ -30,12 +29,9 @@ GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
 
 ## Trivy 스캔 프로세스
 
-Trivy는 두 가지 형식으로 스캔 결과를 출력합니다.
-
-- table 형식: GitHub Issue에 첨부할 사람이 읽기 쉬운 형태
-- json 형식: AI 분석 스크립트에서 CVE를 파싱하기 위한 구조화된 데이터
-
-스캔 범위는 OS 패키지, 언어별 라이브러리, 설정 파일(IaC), Secret을 포함합니다.
+Trivy는 json 형식으로 스캔 결과를 출력합니다.
+스캔 범위는 OS 패키지, 언어별 라이브러리, 설정 파일(IaC), Secret을 포함하며
+AI 분석 스크립트에서 CVE를 파싱하고 AI 보고서 생성에 활용합니다.
 
 ## AI 분석 (Gemini/Groq 하이브리드)
 
@@ -63,4 +59,4 @@ GitHub Issue의 AI 분석 리포트를 확인하고 취약점 수정 후 재푸�
 | 조건 | 결과 |
 |------|------|
 | Critical 0개 | 배포 진행 |
-| Critical 1개 이상 | 배포 중단 |
+| Critical 1개 이상 | 배포 중단 
