@@ -11,7 +11,6 @@ Helm을 통해 kube-prometheus-stack을 설치하여 Grafana와 Prometheus 기�
 |------|------|------|
 | Grafana | 메트릭 시각화 대시보드 | NodePort 30000 |
 | Prometheus | 메트릭 수집 및 저장 | ClusterIP 9090 |
-| AlertManager | 알림 관리 | ClusterIP 9093 |
 | kube-state-metrics | 쿠버네티스 오브젝트 상태 메트릭 수집 | ClusterIP 8080 |
 | node-exporter | 노드 시스템 메트릭 수집 | ClusterIP 9100 |
 
