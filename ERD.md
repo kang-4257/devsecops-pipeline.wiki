@@ -50,7 +50,6 @@
 | high | Integer | High 취약점 수 |
 | medium | Integer | Medium 취약점 수 |
 | low | Integer | Low 취약점 수 |
-| report_text | String | Trivy 스캔 결과 전문 |
 | ai_guide | String | AI 분석 리포트 |
 
 ### vulnerability_logs
@@ -96,7 +95,6 @@ erDiagram
         int high
         int medium
         int low
-        string report_text
         string ai_guide
     }
     vulnerability_logs {
