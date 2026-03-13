@@ -1,7 +1,7 @@
 
 ## 파이프라인 개요
 
-GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
+GitHub Actions 기반 12단계 CI/CD 파이프라인으로 코드 Push 시
 자동으로 빌드, 보안 스캔, AI 분석, 배포까지 전 과정이 진행됩니다.
 
 트리거 조건: main 또는 backup 브랜치에 아래 경로 변경 시 실행
@@ -25,7 +25,6 @@ GitHub Actions 기반 13단계 CI/CD 파이프라인으로 코드 Push 시
 | 10 | Push to Docker Hub | 검증된 이미지 Docker Hub 업로드 |
 | 11 | Deploy to K3s | k3s 클러스터 자동 배포 |
 | 12 | Post Run Trivy Scan | 배포된 이미지 최종 확인용 재스캔 |
-| 13 | Post Checkout code | 코드 체크아웃 확인 |
 
 ## Trivy 스캔 프로세스
 
