@@ -9,7 +9,7 @@ GitHub Actions 기반 12단계 CI/CD 파이프라인으로 코드 Push 시
 - app/, .github/, deployments/, k3s/
 - grafana-svc.yaml, polaris-svc.yaml
 
-## 파이프라인 13단계
+## 파이프라인 12단계
 
 | 단계 | 이름 | 설명 |
 |------|------|------|
