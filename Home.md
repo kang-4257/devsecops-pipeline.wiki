@@ -28,3 +28,6 @@ FastAPI 게시판 애플리케이션을 k3s 쿠버네티스 클러스터에 배�
 | 마일스톤 2 | CI/CD 파이프라인 구축 및 자동 배포 | 03.03 ~ 03.06 |
 | 마일스톤 3 | 보안 검증 및 취약점 개선 | 03.07 ~ 03.10 |
 | 마일스톤 4 | 성능 테스트 및 프로젝트 문서화 | 03.11 ~ 03.12 |
+
+---
+[목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: API →](https://github.com/kang-4257/kang-inho-practice/wiki/API)
