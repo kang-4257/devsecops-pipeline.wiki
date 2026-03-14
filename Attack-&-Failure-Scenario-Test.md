@@ -129,3 +129,6 @@ Pod가 2개 운영 중이라 요청이 분산되어 카운트가 Pod별로 독�
 서버 로그에서 429 응답 확인. Rate Limiting이 정상 동작하여 반복 로그인 시도가 차단됩니다.
 
 <img width="380" height="377" alt="image" src="https://github.com/user-attachments/assets/cc9ef41b-f423-4223-bd11-54970b784c34" />
+
+---
+[← 이전: Security](https://github.com/kang-4257/kang-inho-practice/wiki/Security) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Performance Test →](https://github.com/kang-4257/kang-inho-practice/wiki/Performance-Test)
