@@ -65,3 +65,6 @@
 |------|------|------|------|
 | POST | /api/trivy-report | Trivy 스캔 결과 수신 및 DB 저장 | X-API-Key |
 
+---
+[← 이전: Home](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Application Architecture →](https://github.com/kang-4257/kang-inho-practice/wiki/Application-Architecture)
+
