@@ -87,3 +87,6 @@ CPU 사용률이 50%를 초과하면 Pod를 자동으로 최대 10개까지 증�
 추가 VM 자원 확보 없이 단일 노드 환경에서 진행했습니다.
 멀티 노드 구성보다 파이프라인 자동화, 보안 스캔, AI 분석 연동에
 집중하는 것이 실습 목적에 부합하다고 판단했습니다.
+
+---
+[← 이전: Attack & Failure Scenario Test](https://github.com/kang-4257/kang-inho-practice/wiki/Attack-&-Failure-Scenario-Test) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Vulnerability Fix History →](https://github.com/kang-4257/kang-inho-practice/wiki/Vulnerability-Fix-History)
