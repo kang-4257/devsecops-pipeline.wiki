@@ -109,3 +109,6 @@ kang-inho/
 ├── polaris-svc.yaml      # Polaris NodePort 설정
 └── requirements.txt      # Python 의존성 목록
 ```
+
+---
+[← 이전: API](https://github.com/kang-4257/kang-inho-practice/wiki/API) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: ERD →](https://github.com/kang-4257/kang-inho-practice/wiki/ERD)
