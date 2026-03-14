@@ -110,3 +110,6 @@ erDiagram
     posts ||--o{ comments : "포함"
     trivy_scans ||--o{ vulnerability_logs : "포함"
 ```
+
+---
+[← 이전: Application Architecture](https://github.com/kang-4257/kang-inho-practice/wiki/Application-Architecture) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Infra Architecture →](https://github.com/kang-4257/kang-inho-practice/wiki/Infra-Architecture)
