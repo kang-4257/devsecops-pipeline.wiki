@@ -70,3 +70,6 @@ graph TD
     Web -->|메트릭| Prometheus
     Prometheus --- Monitor
 ```
+
+---
+[← 이전: ERD](https://github.com/kang-4257/kang-inho-practice/wiki/ERD) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Monitoring →](https://github.com/kang-4257/kang-inho-practice/wiki/Monitoring)
