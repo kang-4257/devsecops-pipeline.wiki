@@ -68,3 +68,6 @@ Pod가 노드 자원을 과도하게 점유하지 않도록 CPU, 메모리 제�
 Polaris를 통해 쿠버네티스 배포 구성의 보안 정책 준수 여부를 감사합니다.
 securityContext 설정, 리소스 제한, readinessProbe 등 30여 가지 항목을
 자동으로 검사하고 대시보드에서 결과를 확인할 수 있습니다.
+
+---
+[← 이전: DevSecOps Pipeline](https://github.com/kang-4257/kang-inho-practice/wiki/DevSecOps-Pipeline) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Attack & Failure Scenario Test →](https://github.com/kang-4257/kang-inho-practice/wiki/Attack-&-Failure-Scenario-Test)
