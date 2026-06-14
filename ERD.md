@@ -112,4 +112,4 @@ erDiagram
 ```
 
 ---
-[← 이전: Application Architecture](https://github.com/kang-4257/kang-inho-practice/wiki/Application-Architecture) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Infra Architecture →](https://github.com/kang-4257/kang-inho-practice/wiki/Infra-Architecture)
+[← 이전: 애플리케이션 아키텍처](애플리케이션-아키텍처) | [목록](Home) | [다음: 인프라 아키텍처 →](인프라-아키텍처)
