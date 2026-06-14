@@ -61,4 +61,4 @@ GitHub Issue의 AI 분석 리포트를 확인하고 취약점 수정 후 재푸�
 | Critical 1개 이상 | 배포 중단 
 
 ---
-[← 이전: Monitoring](https://github.com/kang-4257/kang-inho-practice/wiki/Monitoring) | [목록](https://github.com/kang-4257/kang-inho-practice/wiki/Home) | [다음: Security →](https://github.com/kang-4257/kang-inho-practice/wiki/Security)
+[← 이전: 모니터링](모니터링) | [목록](Home) | [다음: 보안 →](보안)
