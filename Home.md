@@ -11,14 +11,14 @@ FastAPI 게시판 애플리케이션을 k3s 쿠버네티스 클러스터에 배�
 | 문서 | 설명 |
 |------|------|
 | [API](API) | API 엔드포인트 목록 및 요청/응답 형식 |
-| [Application Architecture](Application-Architecture) | 기술 스택 선택 근거 및 앱 구조 설명 |
+| [애플리케이션 아키텍처](애플리케이션-아키텍처) | 기술 스택 선택 근거 및 앱 구조 설명 |
 | [ERD](ERD) | DB 스키마 및 테이블 관계 설명 |
-| [Infra Architecture](Infra-Architecture) | 인프라 전체 구성 및 k3s 클러스터 설명 |
-| [Monitoring](Monitoring) | Grafana / Prometheus 모니터링 구성 |
-| [DevSecOps Pipeline](DevSecOps-Pipeline) | GitHub Actions 파이프라인 13단계 설명 |
-| [Security](Security) | 보안 구성 및 공격/장애 시나리오 테스트 |
-| [Performance Test](Performance-Test) | 부하 테스트 계획, 진행, 결과 및 회고 |
-| [Vulnerability Fix History](Vulnerability-Fix-History) | AI 보고서 기반 취약점 수정 이력 |
+| [인프라 아키텍처](인프라-아키텍처) | 인프라 전체 구성 및 k3s 클러스터 설명 |
+| [모니터링](모니터링) | Grafana / Prometheus 모니터링 구성 |
+| [DevSecOps 파이프라인](DevSecOps-파이프라인) | GitHub Actions 파이프라인 13단계 설명 |
+| [보안](보안) | 보안 구성 및 공격/장애 시나리오 테스트 |
+| [성능 테스트](성능-테스트) | 부하 테스트 계획, 진행, 결과 및 회고 |
+| [취약점 수정 이력](취약점-수정-이력) | AI 보고서 기반 취약점 수정 이력 |
 
 ## 개발 기간 및 마일스톤
 
