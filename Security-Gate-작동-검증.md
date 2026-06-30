@@ -10,14 +10,10 @@ Critical 취약점이 발생하는 상황을 재현하여 직접 검증을 진�
 
 ### 검증 목적
 
-[#검증-목적](#검증-목적)
-
 Trivy 스캔에서 Critical 등급 취약점이 발견되면 파이프라인이 Docker Hub Push와
 k3s 배포를 실제로 차단하는지 확인합니다.
 
 ### 검증 방법
-
-[#검증-방법](#검증-방법)
 
 테스트 브랜치(`test-vuln-gate-practice`)를 별도로 생성하여 의도적으로 취약한
 환경을 구성했습니다.
@@ -39,8 +35,6 @@ FROM python:3.9-slim
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c13e8ec3-3808-4345-826c-1186625da06b" />
 
 ### 검증 결과
-
-[#검증-결과](#검증-결과)
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/70e47846-cc05-4ba0-a009-a11734c05c4c" />
 
@@ -77,8 +71,8 @@ Security Gate에 의해 실제로 실행되지 않았음을 외부 시스템 기
 
 ### 결론
 
-[#결론-1](#결론-1)
-
 Critical 취약점이 발견되면 Security Gate가 의도한 대로 배포 파이프라인을
 차단하는 것을 실제 테스트를 통해 검증했습니다. 설계 단계에서 의도했던
 보안 정책이 실제 환경에서도 동일하게 작동함을 확인했습니다.
+
+[← 이전: 취약점 수정 이력](취약점-수정-이력) | [목록](Home)
