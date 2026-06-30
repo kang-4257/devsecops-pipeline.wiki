@@ -1,6 +1,6 @@
 ## Security Gate 작동 검증
 
-[#security-gate-작동-검증](#security-gate-작동-검증)
+
 
 일반적인 운영 환경에서는 베이스 이미지와 의존성을 최신 상태로 유지하고
 있어 Critical 등급 취약점이 발견되지 않습니다. 하지만 Security Gate가
